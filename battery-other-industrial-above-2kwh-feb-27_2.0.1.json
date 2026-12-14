@@ -14063,7 +14063,20 @@
   "createdAt": "2026-09-21T15:01:44.502Z",
   "updatedAt": "2026-09-21T15:01:44.502Z",
   "format": "open-dpp:json",
-  "version": "5.0",
+  "version": "6.0",
+  "euSemantic": {
+    "core": {
+      "version": "0.1.0"
+    },
+    "productGroup": {
+      "code": "battery",
+      "version": "0.1.0-feb-27"
+    },
+    "productSubGroup": {
+      "code": "ind",
+      "version": "0.1.0-feb-27"
+    }
+  },
   "lastStatusChange": {
     "previousStatus": null,
     "currentStatus": "Draft"

@@ -3081,6 +3081,15 @@
   "updatedAt": "2026-04-28T18:34:30.902Z",
   "format": "open-dpp:json",
   "version": "6.0",
+  "euSemantic": {
+    "core": {
+      "version": "0.1.0"
+    },
+    "productGroup": {
+      "code": "textile",
+      "version": "0.1.0"
+    }
+  },
   "lastStatusChange": {
     "previousStatus": null,
     "currentStatus": "Draft"
